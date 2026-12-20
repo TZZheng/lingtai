@@ -1,7 +1,7 @@
 # LingTai star trend
 
-- Latest: **493** stars (2026-12-19)
+- Latest: **493** stars (2026-12-20)
 - Last 7 days: **-16**
 - Since tracking began (2026-03-30): **+482**
-- Sparkline (last 60 days): `███▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▂▁▁▁▁`
+- Sparkline (last 60 days): `██▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▂▁▁▁▁▁`
 - Chart: `trend.png`
